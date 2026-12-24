@@ -1,0 +1,55 @@
+Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+Checking for existing collection 'eval'...
+{'started': '2026-12-23T20:16:11.865056', 'model': 'qwen3:4b', 'digests': {'qwen3:4b': '359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7', 'phi:latest': 'e2fd6321a5fe6bb3ac8a4e6f1cf04477fd2dea2924cf53237a995387e152ee9c'}, 'options': {'temperature': 0, 'seed': 0, 'num_ctx': 16384}, 'k': 5, 'max_rounds': 5, 'embedder': 'ONNXMiniLM_L6_V2', 'chunks': 98, 'index_seconds': 4.3}
+Failed to send telemetry event CollectionQueryEvent: capture() takes 1 positional argument but 3 were given
+1 plain True 1.0 13.74 1 
+1 agentic True 1.0 29.1 1 
+2 agentic True 1.0 45.32 1 
+2 plain True 1.0 52.23 1 
+3 plain True 1.0 9.11 1 
+3 agentic True 1.0 40.53 1 
+4 agentic True 1.0 24.55 1 
+4 plain True 1.0 12.07 1 
+5 plain True 1.0 13.54 1 
+5 agentic True 1.0 22.85 1 
+6 agentic True 1.0 23.31 1 
+6 plain True 1.0 9.26 1 
+7 plain True 1.0 13.46 1 
+7 agentic True 1.0 25.73 1 
+8 agentic True 1.0 25.85 1 
+8 plain True 1.0 13.37 1 
+9 plain True 1.0 11.28 1 
+9 agentic True 1.0 25.4 1 
+10 agentic True 1.0 18.43 1 
+10 plain True 1.0 13.02 1 
+11 plain True 1.0 11.77 1 
+11 agentic True 1.0 20.5 1 
+12 agentic True 1.0 27.46 1 
+12 plain True 1.0 11.8 1 
+13 plain True 1.0 10.68 1 
+13 agentic True 1.0 24.95 1 
+14 agentic True 1.0 24.76 1 
+14 plain True 1.0 11.65 1 
+15 plain True 1.0 11.42 1 
+15 agentic True 1.0 21.03 1 
+16 agentic True 1.0 17.57 1 
+16 plain True 1.0 12.69 1 
+17 plain True 1.0 11.34 1 
+17 agentic True 1.0 27.27 1 
+18 agentic True 1.0 27.89 1 
+18 plain True 1.0 9.35 1 
+19 plain True 1.0 12.1 1 
+19 agentic True 1.0 25.63 1 
+20 agentic True 1.0 17.6 1 
+20 plain True 1.0 10.65 1 
+21 plain True 1.0 10.23 1 
+21 agentic True 1.0 30.67 1 
+22 agentic True 1.0 44.18 1 
+22 plain True 1.0 16.57 1 
+23 plain True 0.0 9.02 1 
+23 agentic True 0.0 19.68 1 
+24 agentic False 1.0 30.83 1 
+24 plain False 1.0 18.2 1 
+25 plain False 0.0 15.06 1 
+25 agentic False 0.0 26.02 1 

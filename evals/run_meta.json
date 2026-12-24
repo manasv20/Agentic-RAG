@@ -1,0 +1,18 @@
+{
+  "started": "2026-12-23T20:16:11.865056",
+  "model": "qwen3:4b",
+  "digests": {
+    "qwen3:4b": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "phi:latest": "e2fd6321a5fe6bb3ac8a4e6f1cf04477fd2dea2924cf53237a995387e152ee9c"
+  },
+  "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 16384
+  },
+  "k": 5,
+  "max_rounds": 5,
+  "embedder": "ONNXMiniLM_L6_V2",
+  "chunks": 98,
+  "index_seconds": 4.3
+}
