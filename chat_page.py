@@ -1,7 +1,7 @@
 import streamlit as st
 from typing import List, Dict, Any, Tuple, Generator
 import ollama
-from Utilities import CHROMA_PATH, COLLECTION_NAME, EMBEDDING_MODEL, LLM_MODEL, RAG_SYSTEM_PROMPT, run_evaluator_grounding_check
+from Utilities import CHROMA_PATH, COLLECTION_NAME, EMBEDDING_MODEL, LLM_MODEL, RAG_SYSTEM_PROMPT, AGENT_SEARCH_PROMPT, run_evaluator_grounding_check
 import logging
 import os
 import time
@@ -321,7 +321,7 @@ def chat_page(collection=None):
         model_name = st.session_state.get("selected_llm_model", LLM_MODEL)
         # Context isolation: system prompt (guardrails) separate from user content
         messages = [
-            {"role": "system", "content": RAG_SYSTEM_PROMPT},
+            {"role": "system", "content": AGENT_SEARCH_PROMPT},
             {"role": "user", "content": prompt},
         ]
         final_text = ""
